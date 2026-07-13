@@ -1,0 +1,230 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&display=swap');
+
+/* Navbar Container */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background: #fff;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    font-family: 'Playfair Display', serif;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* Logo Container */
+.nav-logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+}
+
+.nav-logo img {
+    height: 70px;
+    transition: transform 0.3s ease;
+}
+
+.nav-logo:hover img {
+    transform: scale(1.05);
+}
+
+/* Navigation Menu */
+.nav-menu {
+    display: flex;
+    align-items: center;
+    /* margin-top: 10px; */
+    list-style: none;
+    gap: 35px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #7a6148;
+    transition: color 0.3s ease;
+}
+
+.nav-menu li {
+    cursor: pointer;
+    position: relative;
+    padding: 5px 0;
+}
+
+.nav-menu li:hover {
+    color: #a37854;
+}
+
+/* Underline Animation */
+.nav-menu li::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: -5px;
+    width: 0;
+    height: 2px;
+    background: #a37854;
+    transition: all 0.3s ease;
+    transform: translateX(-50%);
+}
+
+.nav-menu li:hover::after {
+    width: 100%;
+}
+
+/* Login, Cart & Chat Container */
+.login-cart-chat {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+/* Modern Login Button */
+.login-cart-chat button {
+    background: #a37854;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    font-family: 'Playfair Display', serif;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.login-cart-chat button:hover {
+    background: #8c6442;
+    transform: scale(1.05);
+}
+
+.login-cart-chat button:active {
+    background: #7a5235;
+    transform: scale(0.98);
+}
+
+/* Cart & Chat Icons */
+.login-cart-chat img {
+    height: 28px;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.login-cart-chat img:hover {
+    transform: scale(1.1);
+}
+
+/* Cart Count Bubble */
+.cart-count {
+    position: absolute;
+    top: -8px;
+    right: -8px;
+    height: 16px;
+    width: 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Montserrat', sans-serif;
+    border-radius: 50%;
+    background: #a37854;
+    color: white;
+    font-size: 10px;
+    font-weight: bold;
+}
+
+.cart-wrapper {
+    position: relative;
+    display: inline-block;
+}
+
+/* .cart-count {
+    position: absolute;
+    top: -8px;
+    right: -8px;
+    background-color: red;
+    color: white;
+    border-radius: 50%;
+    font-size: 12px;
+    padding: 2px 6px;
+    line-height: 1;
+    min-width: 18px;
+    text-align: center;
+} */
+
+.chat-toggle-btn {
+    display: flex;
+    align-items: center;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 6px;
+}
+
+.chat-toggle-btn img {
+    height: 24px;
+    margin-right: 6px;
+}
+
+.chat-label {
+    font-size: 14px;
+    color: #333;
+}
+
+/* Responsive Navbar */
+@media (max-width: 1024px) {
+    .navbar {
+        padding: 15px 30px;
+    }
+    
+    .nav-menu {
+        gap: 25px;
+        font-size: 14px;
+    }
+
+    .login-cart-chat {
+        gap: 15px;
+    }
+
+    .login-cart-chat button {
+        padding: 8px 16px;
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        align-items: center;
+        padding: 15px 20px;
+    }
+
+    .nav-menu {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    .login-cart-chat {
+        margin-top: 10px;
+    }
+
+    .nav-logo img {
+        height: 60px;
+    }
+}
+
+@media (max-width: 480px) {
+    .nav-menu {
+        font-size: 13px;
+    }
+
+    .login-cart-chat button {
+        padding: 7px 14px;
+        font-size: 12px;
+    }
+
+    .nav-logo img {
+        height: 55px;
+    }
+}

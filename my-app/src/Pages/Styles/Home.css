@@ -1,0 +1,388 @@
+/* General styles */
+.home {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  margin-top: 20px;
+  padding: 0 20px; /* Added padding for responsive design */
+}
+
+/* Swiper container */
+.hero-slider {
+  margin-top: 20px;
+  margin-bottom: 20px;
+  width: 90%; /* Keeps the width similar to the original value */
+  max-width: 1200px; /* Prevents stretching too much */
+  height: 500px; /* Same height as in the original CSS */
+  overflow: hidden;
+  border-radius: 10px; /* Rounded corners for sleek look */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Soft, subtle shadow */
+  transition: transform 0.3s ease-in-out; /* Smooth zoom effect on hover */
+}
+
+.hero-slider:hover {
+  transform: scale(1.05); /* Subtle zoom effect on hover */
+}
+
+/* Slider images */
+.slider-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Ensures images fill the container without distortion */
+  border-radius: 10px; /* Matches the container's rounded corners */
+  transition: opacity 0.3s ease-in-out; /* Smooth fade transition */
+}
+
+.hero-slider:hover .slider-image {
+  opacity: 0.8; /* Slight fade effect on hover */
+}
+
+/* Swiper navigation buttons */
+.swiper-button-prev,
+.swiper-button-next {
+  color: rgb(97, 97, 97) !important;
+  font-size: 24px;
+  padding: 10px;
+  transition: background-color 0.3s ease;
+}
+
+/* Pagination dots */
+.swiper-pagination-bullet {
+  background: rgba(255, 255, 255, 0.7) !important; /* Semi-transparent bullets */
+  opacity: 0.7;
+  transition: background 0.3s ease, opacity 0.3s ease; /* Smooth transition */
+}
+
+.swiper-pagination-bullet-active {
+  background: #7a5a02 !important; /* Highlighted dot color */
+  opacity: 1;
+}
+
+/* Category Section */
+.category-section {
+  width: 100%;
+  margin-top: 60px;
+  text-align: center;
+  padding: 0 20px; /* Added padding for responsiveness */
+}
+
+.category-section h2 {
+  font-size: 32px;
+  margin-bottom: 40px;
+  color: rgb(155, 127, 75); /* Keeping the color scheme */
+  font-weight: bold; /* Added boldness for emphasis */
+  text-transform: uppercase; /* Adds a more modern feel */
+  letter-spacing: 2px; /* Adds some space between letters */
+}
+
+.category-list {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-bottom: 50px; /* Added space below for separation */
+}
+
+.category-item {
+  width: 300px;
+  height: 300px;
+  text-align: center;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative; /* Allows for hover effects on image */
+}
+
+.category-item:hover {
+  transform: scale(1.1);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2); /* Stronger shadow on hover */
+}
+
+.category-image {
+  margin-top: 40px;
+  width: 60%;
+  height: auto;
+  /* object-fit: cover; */
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+}
+
+.category-item:hover .category-image {
+  transform: scale(1.1); /* Zoom in on the image when hovered */
+}
+
+.category-item p {
+  font-size: 20px;
+  margin-top: 15px;
+  color: rgb(87, 69, 38); /* Slightly darker for better readability */
+  font-weight: 600;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .category-item {
+    width: 250px; /* Reduce width for medium screens */
+    height: 300px;
+  }
+
+  .category-section h2 {
+    font-size: 28px;
+    margin-bottom: 30px;
+  }
+}
+
+@media (max-width: 480px) {
+  .category-item {
+    width: 100%; /* Full-width items for very small screens */
+    height: 250px;
+  }
+}
+
+/* Featured Products Section */
+.featured-products {
+  width: 100%;
+  margin-top: 30px;
+  text-align: center;
+}
+
+.featured-products h2 {
+  font-size: 32px;
+  margin-bottom: 30px;
+  color: rgb(155, 127, 75);
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+/* Product Cards Wrapper */
+.featured-products .product-cards {
+  display: flex;
+  justify-content: center;
+  gap: 35px;
+  flex-wrap: wrap;
+  padding: 20px;
+}
+
+/* Product Card Styling */
+.product-cards .product-card {
+  width: 270px;
+  height: 460px;
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  text-decoration: none;
+  overflow: hidden;
+  position: relative;
+  padding-bottom: 15px;
+}
+
+.product-cards .product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Product Image */
+.product-card .product-image {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 15px 15px 0 0;
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover .product-image {
+  transform: scale(1.06);
+}
+
+/* Product Info */
+.product-card .product-info {
+  padding: 15px;
+}
+
+.product-card .product-info h3 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #6b3d1d;
+  transition: color 0.3s ease;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.product-card:hover .product-info h3 {
+  color: #a37854;
+}
+
+/* Product Price */
+.product-card .product-info p {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #a37854;
+  margin-bottom: 10px;
+}
+
+/* Buy Now Button */
+.product-info .buy-btn {
+  background-color: #a37854;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: bold;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  text-transform: uppercase;
+  width: 85%;
+  padding: 12px;
+  align-self: center;
+  display: block;
+  margin: auto;
+}
+
+.product-info .buy-btn:hover {
+  background-color: #8c6442;
+  transform: scale(1.05);
+}
+
+.product-info .buy-btn:active {
+  background-color: #7a5235;
+  transform: scale(0.98);
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .product-cards {
+    gap: 25px;
+  }
+
+  .product-card {
+    width: 45%;
+  }
+}
+
+@media (max-width: 768px) {
+  .product-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .product-card {
+    width: 80%;
+  }
+}
+
+@media (max-width: 480px) {
+  .product-card {
+    width: 95%;
+  }
+}
+
+/* Customer Testimonials Section */
+.testimonials {
+  width: 100%;
+  text-align: center;
+  margin: 60px auto 40px;
+}
+
+.testimonials h2 {
+  font-size: 30px;
+  margin-bottom: 30px;
+  color: rgb(155, 127, 75);
+  font-weight: bold;
+}
+
+/* Testimonial Cards Wrapper */
+.testimonial-cards {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+/* Individual Testimonial Card */
+.testimonial-card {
+  width: 320px;
+  padding: 20px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+}
+
+/* Testimonial Image */
+.testimonial-img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+  border: 3px solid #5a2d0c;
+}
+
+/* Testimonial Text */
+.testimonial-card p {
+  font-size: 16px;
+  color: #555;
+  font-style: italic;
+  margin-bottom: 12px;
+}
+
+/* Customer Name */
+.testimonial-card h4 {
+  font-size: 18px;
+  font-weight: bold;
+  color: #6b3d1d;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .testimonial-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .testimonial-card {
+    width: 80%;
+  }
+}
+
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .hero-slider {
+    height: 350px; /* Adjust height for smaller screens */
+  }
+  .category-list {
+    flex-direction: column;
+    align-items: center;
+  }
+  .product-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+  .testimonial-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+  .newsletter input {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+}

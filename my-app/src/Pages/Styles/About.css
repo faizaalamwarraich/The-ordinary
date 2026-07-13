@@ -1,0 +1,120 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&display=swap');
+
+/* General Container */
+.about-container {
+    font-family: 'Playfair Display', serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+/* Top Section */
+.about-top {
+    display: flex;
+    width: 100%;
+    /* background-color: #c2a382; */
+    background-color: #af8457; /* Warm Beige */
+    justify-content: space-between;
+    align-items: center;
+}
+
+.about-text {
+    width: 50%;
+    color: white;
+    text-align: justify;
+}
+
+.about-text h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+    padding: 0 60px;
+}
+
+.about-text p {
+    font-size: 18px;
+    padding: 0 60px;
+}
+
+.about-img-top {
+    width: 50%;
+    height: 800px;
+    background-size: cover;
+    background-position: center;
+}
+
+/* Middle Section */
+.about-middle {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    background-color: white;
+    justify-content: center;
+    align-items: center;
+}
+
+.about-left {
+    width: 30%;
+    background-color: #a37854; /* Deep Brown */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 400px;
+}
+
+.vertical-text {
+    transform: rotate(-90deg);
+    font-size: 36px;
+    font-weight: bold;
+    color: white;
+}
+
+.about-content {
+    width: 40%;
+    padding: 20px;
+    text-align: justify;
+}
+
+.about-content p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+    padding: 0 30px;
+    color: #774116;
+}
+
+.about-right {
+    width: 30%;
+    background-color: #c4a484; /* Soft Taupe */
+    height: 400px;
+}
+
+/* Bottom Section */
+.about-bottom {
+    display: flex;
+    width: 100%;
+}
+
+.about-img-bottom {
+    width: 50%;
+    height: 800px;
+    background-size: cover;
+    background-position: center;
+}
+
+.about-goal {
+    width: 50%;
+    background-color: #8c7252; /* Rich Mocha */
+    color: white;
+    display: flex;
+    text-align: justify;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+    font-size: 18px;
+}
+
+.about-goal p {
+    padding: 0 40px;
+}

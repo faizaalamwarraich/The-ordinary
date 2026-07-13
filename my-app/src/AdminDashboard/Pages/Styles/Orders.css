@@ -1,0 +1,130 @@
+/* Orders Container */
+.orders-container {
+    padding: 30px;
+    background-color: #ffffff; /* Light background for better contrast */
+    border-radius: 8px; /* Rounded corners for the container */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05); /* Subtle shadow for depth */
+}
+
+/* Orders Title */
+.orders-title {
+    font-size: 2.2rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+    color: #2c3e50;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Search Box */
+.orders-search {
+    margin-bottom: 30px;
+    display: flex;
+    justify-content: flex-start;
+    gap: 20px;
+}
+
+.orders-search input {
+    padding: 12px;
+    width: 350px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    outline: none;
+    transition: border 0.3s ease;
+}
+
+.orders-search input:focus {
+    border: 1px solid #3498db; /* Highlight the input on focus */
+}
+
+/* Orders Table */
+.orders-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.orders-table th, .orders-table td {
+    padding: 15px;
+    text-align: left;
+    border: 1px solid #ddd;
+    font-size: 16px;
+}
+
+.orders-table th {
+    background-color: #3498db;
+    color: #fff;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.orders-table td {
+    background-color: #fff;
+    color: #2c3e50;
+}
+
+/* Row Hover Effect */
+.orders-table tr:hover {
+    background-color: #f2f9fc; /* Light blue background when hovering rows */
+}
+
+.orders-table tr:nth-child(even) {
+    background-color: #f9f9f9; /* Alternating row colors for better readability */
+}
+
+/* Status Labels */
+.status {
+    padding: 6px 12px;
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: 500;
+    text-transform: capitalize;
+    color: #fff;
+}
+
+.status.pending {
+    background-color: #f39c12;
+}
+
+.status.shipped {
+    background-color: #27ae60;
+}
+
+.status.delivered {
+    background-color: #2980b9;
+}
+
+/* Action Buttons */
+.order-view-btn, .order-edit-btn {
+    background-color: #3498db;
+    color: #fff;
+    padding: 10px 20px;
+    margin-right: 10px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s ease;
+}
+
+.action-btn:hover {
+    background-color: #2980b9;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .orders-search input {
+        width: 100%;
+        padding: 10px;
+    }
+
+    .orders-table th, .orders-table td {
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    .orders-title {
+        font-size: 1.8rem;
+    }
+}
